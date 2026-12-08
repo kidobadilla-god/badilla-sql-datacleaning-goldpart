@@ -70,4 +70,6 @@ Run the scripts from the project folder (they use relative paths).
   Gold does not use it. Consider removing it from `transform.py`.
 
 ## 6. Team
-Add your 3 group members' names and roles here.
+Rodel P. Badilla Jr.
+Renell Josh I. Cuerquis
+Jose Gabriel Yana
